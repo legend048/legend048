@@ -1,16 +1,18 @@
-## Hi there 👋
+# Prakhar Sharma
 
-<!--
-**legend048/legend048** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build Python and Django services for document processing, speech interfaces, and web applications. My work has included cleaning up noisy scans before OCR, building multilingual translation tools, and using Celery to process audio uploads in the background.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What you can explore |
+| --- | --- |
+| [Speech-to-speech FAQ assistant](https://github.com/legend048/speech-gemini-api/blob/main/api/views.py) | A Django endpoint accepts a WAV question, transcribes it, gives Gemini examples from a university FAQ, and returns the answer as an MP3. |
+| [OCR annotation toolkit](https://github.com/legend048/label-studio-OCR-template) | A Label Studio template captures text and its location on a page. The Python converter groups characters into words and words into paragraphs, preserving their bounding boxes. |
+| [curltime](https://github.com/legend048/curltime) | A command-line tool for finding where an HTTP request spends its time. It reports median and p95 latency and can fail a CI check when an endpoint regresses against a saved baseline. |
+| [CampusVoice](https://github.com/legend048/campusvoice) | A student feedback app built with React, TypeScript, Cloudflare Workers, and MongoDB. Students track feedback while administrators review submissions and record responses. |
+
+## Tools I use
+
+- **Backend and data** · Python, Django, PostgreSQL, Redis, Celery
+- **Applied AI** · TensorFlow, OpenCV, Gemini, Azure Cognitive Services, Google Vision
+- **Web and delivery** · React, JavaScript, Docker, Git, Linux
