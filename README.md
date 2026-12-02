@@ -6,6 +6,7 @@ I build Python and Django services for document processing, speech interfaces, a
 
 | Project | What you can explore |
 | --- | --- |
+| [Tool Studio](https://www.toolstudio.dev/) | I built, own, and maintain this collection of 68 free web tools. Its [OCR tool](https://www.toolstudio.dev/image-to-text/) reads printed text from screenshots and scans and creates searchable PDFs in the browser. |
 | [Speech-to-speech FAQ assistant](https://github.com/legend048/speech-gemini-api/blob/main/api/views.py) | A Django endpoint accepts a WAV question, transcribes it, gives Gemini examples from a university FAQ, and returns the answer as an MP3. |
 | [OCR annotation toolkit](https://github.com/legend048/label-studio-OCR-template) | A Label Studio template captures text and its location on a page. The Python converter groups characters into words and words into paragraphs, preserving their bounding boxes. |
 | [curltime](https://github.com/legend048/curltime) | A command-line tool for finding where an HTTP request spends its time. It reports median and p95 latency and can fail a CI check when an endpoint regresses against a saved baseline. |
